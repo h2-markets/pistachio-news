@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:20:31.071Z",
+ "generatedAt": "2026-12-26T10:55:09.814Z",
  "articles": [
   {
    "title": "Capacity market 2028, assegnati 44 GW. Record per le batterie",
@@ -3974,6 +3974,15 @@
    "origin": "New Statesman"
   },
   {
+   "title": "Quaschning erklärt: Söder will fracken",
+   "summary": "Hohe Gaspreise, ziemlich leere Gasspeicher? Markus Söder will in Deutschland Erdgas fracken. Die Potenziale sind begrenzt, die Förderung würde Jahre dauern, die Wirtschaftlichkeit ist fraglich, die Zustimmung vor Ort auch. Gut für den Ministerpräsidenten, dass es in Bayern kaum Vorkommen gibt.",
+   "link": "https://klimareporter.de/finanzen-wirtschaft/quaschning-erklaert-soeder-will-fracken",
+   "date": "2026-12-26T10:00:00.000Z",
+   "source": "Klimareporter",
+   "image": "https://images/karo3imgmanager/resized/standard-1/qe537-416-277-80-c.jpg",
+   "origin": "Klimareporter"
+  },
+  {
    "title": "Meme, manga e Gramsci: la battaglia della destra per conquistare l’immaginario dei giovani",
    "summary": "Da Vox a Trump fino a Meloni: come la destra usa Star Wars, meme, cultura pop e Gramsci per parlare ai giovani e contendersi l’egemonia culturale.",
    "link": "https://www.valigiablu.it/meme-manga-gramsci-destra-cultura-pop/",
@@ -7468,35 +7477,6 @@
    "origin": "Energy Live News"
   },
   {
-   "title": "AfD: Ulrich Siegmund gibt seinen Wählern ein leeres, aber mächtiges Versprechen",
-   "summary": "Der neue Ministerpräsident von Sachsen-Anhalt tut auf Social Media so, als könne jeder mitmachen beim Regieren, Seite an Seite mit ihm. Natürlich ist das eine Illusion. Wer ihn besiegen will, muss darauf eine Antwort finden.",
-   "link": "https://www.sueddeutsche.de/meinung/ulrich-siegmund-afd-sachsen-anhalt-social-media-kommentar-li.3594599",
-   "date": "2026-12-21T10:40:28.000Z",
-   "source": "Süddeutsche Zeitung",
-   "author": "Philipp Bovermann",
-   "image": "https://www.sueddeutsche.de/2026/12/21/3ff8964a-8e9c-4b14-9143-07e018e66183.jpg?rect=222%2C0%2C3556%2C2667&width=1000&fm=jpg&q=60",
-   "origin": "Süddeutsche Zeitung · Meinung"
-  },
-  {
-   "title": "Genex secures extra funding for 250 MW Australian pumped hydro project",
-   "summary": "Genex Power has secured an additional AUD 100 million ($64.7 million) in financing for its 250 MW/2 GWh Kidston pumped hydro project in Australia, bringing total project funding from the federal government to AUD 710 million. Commercial operations are expected to begin in mid-2027.",
-   "link": "https://www.pv-magazine.com/2026/12/21/genex-secures-extra-funding-for-250-mw-australian-pumped-hydro-project/",
-   "date": "2026-12-21T10:30:00.000Z",
-   "source": "pv magazine",
-   "author": "Brian Publicover",
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/kidston-overview.jpg",
-   "imgChecked": true,
-   "origin": "pv magazine"
-  },
-  {
-   "title": "EU Gas Market: Record LNG Inflows Ease Prices, but Thin Storage Keeps Winter Spike Risks Alive",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DYlVZbEF6WUc5MGlHaW9iblBEU0UxeE5UYjcxYUNGSFNEZTlKV2YwaUxMelJSLWlVQ0M4aEZPLW1WbzVGeGYwT21RSGtwOXJyNEhYc1FiSXljcl9ueVZMb2FaMWY0cHFEMjZiZ1owU1h2S1JWQXg3QWV3?oc=5",
-   "date": "2026-12-21T10:24:28.000Z",
-   "source": "Anas Alhajji | Substack",
-   "origin": "Google News · Energy"
-  },
-  {
    "title": "Cybersecurity, soggetti essenziali e diritto di accesso agli atti",
    "summary": "L’avvento della sicurezza informatica nel mondo dell’energia ha portato con sé una serie di vincoli normativi a cui ottemperare, a partire da quanto discende dalla direttiva europea Network and Information Security 2022/2555 (si veda Cybersecurity, le linee guida per la Nis 2). Tutto ciò non…",
    "link": "https://www.qualenergia.it/pro/articoli-pro/cybersecurity-soggetti-essenziali-diritto-accesso-atti/",
@@ -7676,16 +7656,6 @@
    "origin": "The Guardian · Art and design"
   },
   {
-   "title": "Las urnas no dieron un cheque en blanco",
-   "summary": "A Feijóo se le puede acusar de radicalizar las posiciones del PP, pero no de engañar a sus electores, que sabían que pactaría con Vox",
-   "link": "https://elpais.com/ideas/2026-12-20/las-urnas-no-dieron-un-cheque-en-blanco.html",
-   "date": "2026-12-20T04:30:00.000Z",
-   "source": "El País",
-   "author": "Inmaculada Carretero Castaño",
-   "image": "https://imagenes.elpais.com/resizer/v2/QQVH4GOSMVFQFCDANPUOO4AAJU.jpg?auth=e9265800ffd371b4fcf00be25f7ff8c9793f45eb64bc21ab75c8502c7e430a2d",
-   "origin": "El País · Ideas"
-  },
-  {
    "title": "Remigración = deportación = limpieza étnica",
    "summary": "Vox usa eufemismos porque es consciente del rechazo que generan sus propuestas",
    "link": "https://elpais.com/ideas/2026-12-20/remigracion-deportacion-limpieza-etnica.html",
@@ -7693,6 +7663,16 @@
    "source": "El País",
    "author": "Joaquín Estefanía",
    "image": "https://imagenes.elpais.com/resizer/v2/XZF2RUQXPBFARNZA4EH7DNGG2U.jpg?auth=1fb6473693d7fd54ce52be3bcd550db718d5c248e1f51bd8a76bbb37d90a3750",
+   "origin": "El País · Ideas"
+  },
+  {
+   "title": "Las urnas no dieron un cheque en blanco",
+   "summary": "A Feijóo se le puede acusar de radicalizar las posiciones del PP, pero no de engañar a sus electores, que sabían que pactaría con Vox",
+   "link": "https://elpais.com/ideas/2026-12-20/las-urnas-no-dieron-un-cheque-en-blanco.html",
+   "date": "2026-12-20T04:30:00.000Z",
+   "source": "El País",
+   "author": "Inmaculada Carretero Castaño",
+   "image": "https://imagenes.elpais.com/resizer/v2/QQVH4GOSMVFQFCDANPUOO4AAJU.jpg?auth=e9265800ffd371b4fcf00be25f7ff8c9793f45eb64bc21ab75c8502c7e430a2d",
    "origin": "El País · Ideas"
   },
   {
@@ -8785,6 +8765,22 @@
    "source": "New Statesman",
    "author": "Rachel Cunliffe",
    "origin": "New Statesman"
+  },
+  {
+   "title": "Wars drive up oil and gas prices, adding S$883 billion to global energy bill this year",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHpZMHF2UTlwbDJEbG9XWm4tTmlnNjVrU2pCYzgtTk1ab1c2bm5SSVJ4Rm1YYzRUcUMwMWN2b29JdC01dmJ0QmZkWUZiZmVHNzd5Zi1wTXRsT2stYkhtN3VEZzZodFg4anJQYmYtNTh6eTRKTE5pbzU1a0FWUlhlTWp0bHhQWTZCSjc5X0NiZjlwX1ZENzFBejQtd3ExUUtYWkN2RE9MbmoxaFNvZm9kdQ?oc=5",
+   "date": "2026-12-26T10:33:51.000Z",
+   "source": "联合早报",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "China says US must ‘stop threatening Cuba’",
+   "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+   "date": "2026-12-26T10:24:52.000Z",
+   "source": "Al Jazeera",
+   "origin": "Al Jazeera"
   },
   {
    "title": "Edmund de Waal: ‘I built my own kiln and was firing it with propane gas. There was an explosion. I survived’",
@@ -12004,6 +12000,47 @@
    "origin": "The Marginalian"
   },
   {
+   "title": "El muérdago bate un récord insólito: su ADN alcanzaría los 60 metros si se pudiera estirar",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelVKcFhCbXFOU003SFR6ZjJwWVB6cUJqejlIUWRMcnMyTUNmSElXUmZsSDAtN1VBZWFObUdiQ01td3kzNzFMdWdvd3FsS0tWYzhOOUloMllIN3U5RmcxSTJyeTRkQk04N0lrMGhGTTFMdDJkWjRWY1VnZVQtaTZkUGxOODlsQThOWUZzQXNvTzV0NkZJbmt1N0l4SU0tZU80N0JFNFlMSE52NFJxcG9qX2w5OHllTTNoLVJHVm1wSG5EQdIBxwFBVV95cUxONllMc1VyenlGWTc4WEdMZE9iM0RlUF8wMUZJTG9EOGtjVXIwbHFOb1RoZTdVRlg0dHRhX0dnYU9YTlVQbEpzUW5wUmFERTl4azBFOGJsTUt4ZVRWT3JNZ1N0ckRsZndlcWNlem5CN29ZZ05WQUNtNy0yYUV6OW1KYnFfTkRKb3BEMFlFRmlUd3VlSWYza3BUWFo4cjF6enVMVHBHeF9rT05hWTJvWktidGpWZ2lRUWtoTEtPMV9WYzgtSDQzckM0?oc=5",
+   "date": "2026-12-26T10:44:47.000Z",
+   "source": "El Debate",
+   "origin": "Google News · Insólito"
+  },
+  {
+   "title": "«Ex monastero, critica surreale: ottenuti due finanziamenti ma la minoranza polemizza lo stesso»",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRzZsck1tU1dJNHIwN3FUWG1lUVg2TURsMjNaLTBxOHdwbkVJaUtBRkZiRnlHLUZTdFJfbUpkY1F0TTVWZGhHYUFWRnoyMHFZYUYyN1NRTXpBc0FuUTJnb3lUNERGb09IYXplVGNkbXF6bUVjV2lVZUViVDJrSlQ3ZGdVcFJKR2R1cjBNb3VlWWwzeDZ2bzdyejFhNjNEeW4xa0FXRktWVU9PNHJiR3paU2xQWU5rNkNuLXdDS1lYLXAwMm9BdDBnNkk1VmZ5TGdpc1B2cVZzVGZnT0sxcHlv?oc=5",
+   "date": "2026-12-26T10:34:43.000Z",
+   "source": "Cronache Maceratesi",
+   "origin": "Google News · Insolito"
+  },
+  {
+   "title": "BASILICATA DA RECORD PER IL CONSUMO ENERGETICO DA FONTI RINNOVABILI",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbVlPdERuWFBzY3VVX0pWdnNqV2RGbE5yLUdoVkhDREhoaDhGTmtJZ3FpaWkzdENwM1IweTBURUNnUEZpeDRYc0l4VGRyOGZxZG4zbkN6VzU3VEhjTWdsT2h3UUdzNWtVdm5fdEIyZ3VjMlMtV1dkVWVFamd6M1hXRGloMW9XRjdBd2I3NEZpNmhSdHNwVDQwbjl6ZUN3a3NibkpqbEFZUkJDTnF0OXpCNmp5aVlVUzczTjZ5Mjd6YUdaR1JCNktOalZ5RnJlZ2M?oc=5",
+   "date": "2026-12-26T10:32:52.000Z",
+   "source": "Basilicata Digital Channel",
+   "origin": "Google News · Energia"
+  },
+  {
+   "title": "Albisola, nella chiesa del Santuario della Pace il concerto “InSolito Natale”",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM09yY1hlUnN0QkxUM045Snc4QWJSeEhTVWkwSHFjRlZaeGdBeW9VVVFYb1VWRDhXSHo5Y09pb1FURTRGS1ViTXFIZHZVQ2R6X21CMmRhdkZ4d3YzRjh0SGJFcU5oRVROa0NsSFFXZ3Vkd0hpMDMtUUEyd0hvRG5STDJudDVXaklVNTNFbzlZWXFoTnVZcXAzVnA5ZGs3SG5pZ1VRM9IBqgFBVV95cUxObkJNTmh5YU5BUGs2dkNFdWYtSmdQSWRvdzhVWE9LSjBYWG5CU055OEpGS1hYY3d2VlpKV1piS2hmRlBPYXU4MHZ2bEM2b3ZMS3RRUDVUaUd1cHBfZExnbGctOUhNUHRKamcxeFREX1NrczN4ZFhxT3dSamtwZnkzcnZvZlBjN0lJMFdPRjE4SktwY2doOVZ5QlFSa0tWSGVxcFotaGZDN1YxUQ?oc=5",
+   "date": "2026-12-26T10:06:00.000Z",
+   "source": "IVG.it",
+   "origin": "Google News · Insolito"
+  },
+  {
+   "title": "Frauke Finsterwalder über ihre Verfilmung des Romans \"Eurotrash\"",
+   "summary": "Frauke Finsterwalder über ihre Verfilmung des Romans \"Eurotrash\" Alia Lübben Sat, 12/26/2026 - 11:00",
+   "link": "https://www.monopol-magazin.de/frauke-finsterwalder-ueber-ihre-verfilmung-des-romans-eurotrash",
+   "date": "2026-12-26T10:00:06.000Z",
+   "source": "Monopol",
+   "author": "Alia Lübben",
+   "origin": "Monopol"
+  },
+  {
    "title": "Perché piace così tanto la serie su Mary Bennet, la sorella meno interessante di Orgoglio e Pregiudizio?",
    "summary": "Di ritorno su Sky e NOW per un appuntamento natalizio, la serie “The Other Bennet Sister” ha conquistato i cuori degli spettatori con la dolcezza determinata di una protagonista che si riscatta L’articolo \" Perché piace così tanto la serie su Mary Bennet, la sorella meno interessante di Orgoglio e…",
    "link": "https://www.artribune.com/arti-performative/cinema/2026/12/the-other-bennet-sister-serie-tv-successo/",
@@ -12173,7 +12210,7 @@
    "origin": "Google News · Insólito"
   },
   {
-   "title": "Japan's defence minister admits communication failures over soldier's death",
+   "title": "Japan's defence minister admits failures over soldier's death",
    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-26T05:10:00.000Z",
@@ -12344,6 +12381,15 @@
    "date": "2026-12-25T21:15:05.000Z",
    "source": "BBC News",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+   "origin": "BBC News · World"
+  },
+  {
+   "title": "Bruce Willis' wife calls for US dementia registry",
+   "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-25T21:01:04.000Z",
+   "source": "BBC News",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
    "origin": "BBC News · World"
   },
   {
@@ -13719,19 +13765,19 @@
    "origin": "Google News · Insolito"
   },
   {
-   "title": "La insólita sensación de viajar en un coche con nadie al volante en un robotaxi Waymo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSzVyQ1VlWk5WZEk0Q21CT0dRdWd2RTAzQUpzTXZJdnFsSXlORkRNMW5DQTVudnhBUVkwbDRHRE1iN1F4andnOHk1QlV3WEVfRGZvbnZuMXU3OWRUcWQzb0dpRDc4RDNYUjBuREVMaExYczlDOTU0RE1FMjk1MjMzOV9YcWVPb25XSjZVckFSSWdiM2xHZDlXZTZ3WnpvdHpfZ1dYUEZiRWtPem1pOXg5WHpvNDNaMDJFVUMwTWNpRWVDRGVEa0FmeFBGNE5GOFB6TGlZZDd2bmI0TWx2dTVtOG1aMFBoT3RieEZzRGVUSWR2NEVkbVIyWEVn0gH_AUFVX3lxTFBEV1JoWGNmLXNzaWNndnhMMW11RFRXX215TVBHOGpWQnhNR3o4Y1RRbkl6Q0xJdG9oWjVzTkRaQXlDVU5zQmJPUDVZX19WTVdvRUJxc3FXbW16SEhJRzRuVFc4TnhxS1RhUkczYjdNY3J6VmdQUDg2aUlyWV9EOFNZTFRwaVIyZmxnaHNpc25GX0VlbjJSeFhleGJUZy1qSko3alVqbXFjeXU3cnotLUt6UUVvSGUxTDVqVF9yQUJSNExwRDRZNFJJVWVVUm1vUWpxb2FmNTFvOFhWeXJtdkpzQ29KWklLMmU1NUJVSzJrU01lN2JNbTNRTWE2UzhPYw?oc=5",
-   "date": "2026-12-24T04:00:00.000Z",
-   "source": "El Español",
-   "origin": "Google News · Insólito"
-  },
-  {
    "title": "Cuatro habanos, un busto de Lenin y 16 experimentos: la insólita Navidad del mayor explorador polar de España en la Antártida",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2RMS2pzZUJlci1PdEh4SE9WR1FWdmlxYklXc2pxRkc5LVhqbjRHeHRxSE12V09UM29SUjNmWU9Nb2VZVDRoZVltQl9pY1FldmhfWk9KQTQ1YmtfRlNBUkFKR2RXUGV5b1ZjaGNPVHJ6T1BKUm9QeFZVOE9oeFdQZUNrNGM3Um1LemlRRzJ4V0NtS0dCTU0wemZDX1RfZm5JY2tydWo5eUV6WV9PYWtkQQ?oc=5",
    "date": "2026-12-24T04:00:00.000Z",
    "source": "El Confidencial",
+   "origin": "Google News · Insólito"
+  },
+  {
+   "title": "La insólita sensación de viajar en un coche con nadie al volante en un robotaxi Waymo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSzVyQ1VlWk5WZEk0Q21CT0dRdWd2RTAzQUpzTXZJdnFsSXlORkRNMW5DQTVudnhBUVkwbDRHRE1iN1F4andnOHk1QlV3WEVfRGZvbnZuMXU3OWRUcWQzb0dpRDc4RDNYUjBuREVMaExYczlDOTU0RE1FMjk1MjMzOV9YcWVPb25XSjZVckFSSWdiM2xHZDlXZTZ3WnpvdHpfZ1dYUEZiRWtPem1pOXg5WHpvNDNaMDJFVUMwTWNpRWVDRGVEa0FmeFBGNE5GOFB6TGlZZDd2bmI0TWx2dTVtOG1aMFBoT3RieEZzRGVUSWR2NEVkbVIyWEVn0gH_AUFVX3lxTFBEV1JoWGNmLXNzaWNndnhMMW11RFRXX215TVBHOGpWQnhNR3o4Y1RRbkl6Q0xJdG9oWjVzTkRaQXlDVU5zQmJPUDVZX19WTVdvRUJxc3FXbW16SEhJRzRuVFc4TnhxS1RhUkczYjdNY3J6VmdQUDg2aUlyWV9EOFNZTFRwaVIyZmxnaHNpc25GX0VlbjJSeFhleGJUZy1qSko3alVqbXFjeXU3cnotLUt6UUVvSGUxTDVqVF9yQUJSNExwRDRZNFJJVWVVUm1vUWpxb2FmNTFvOFhWeXJtdkpzQ29KWklLMmU1NUJVSzJrU01lN2JNbTNRTWE2UzhPYw?oc=5",
+   "date": "2026-12-24T04:00:00.000Z",
+   "source": "El Español",
    "origin": "Google News · Insólito"
   },
   {
@@ -14828,7 +14874,7 @@
   {
    "title": "Amori vip, le coppie sbocciate nel 2026: l'incontro surreale di Alessia Marcuzzi, Chiara Ferragni e le consapevolezze, il gossip su Elodie",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOHlDbHhHMkROdzlEUmRIMWJrYXF1MFIzZXdObmNiQ0ZVeThMLU81QXNra21ObkZJVWFvTHJSbHJzRmQyRnBNQ0ZYZ3NhWmV6cGVacmtDRWxwMjVfVEJUWTdta0VFcGdCMjlpYWkxWEJHbGtsTko5djhfZHQwSnZSWm1iTFNoZVlGZmZ0UThVS0s2RzhWWXlKbkp6aWZySTBoZkNWWVBqeHdZSmd3ckFyTWJyZ3BHd3lXYnFPLTNLV2FJcmPSAbIBQVVfeXFMTzdQQmNKR2xmYXNEbVM2TVpVNTVpV1I1OEFORl92YTFHV1FRSmtMaEhJQzIxSnlVUWR6b0JYRnFJTTJhS2QwSnZXX0EzWE9UXzdvQXJCWHBSdTY0bzN1alhhcVFjU3pZaUZ4akJGbXFLTlREY2tlTFdvTmpjbmlCZ2gwV1BXa2tscEJjM0NTdDV3aUZOYWtiVTFodTNIVVhmOVJpVG5vdE0tT3NJSzVaZ2VQZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWVpjUTdSTDY5VzBsaW1mX3JnUVJCNTRMa3d4cDFJeEk3ZUhiaFFkZFFiOVh5RU5Ec1ZrVlBzQUZBQlhBSUlleTE5cTlkOUN1TmxhTkVPaW9ybjFhSGVBc243NWZKVl81Y3J4d1lnUVlVVzlqQWpTTFV5MkFfcTZkc1pLbVhSN3Z4WkVfTHNYbEQ0dTDSAYIBQVVfeXFMTkpSQVRTUVFxRW05cWtZcDFQUm1GbFZON2xCbjN3eTQzRXcwa21wZ3AyeGhRZlpPZk5ucUxXcm1iS3d5c0RhMzIxdW9uQVAyOXF4MV9CbzA0TEZXdHNCSjBUOEw4NW5zVTByMVF6X0RVWTNsQXJWMUVrRk4zeHhKLWIxQQ?oc=5",
    "date": "2026-12-23T04:00:04.000Z",
    "source": "Leggo.it",
    "origin": "Google News · Insolito"
@@ -15355,9 +15401,9 @@
   {
    "title": "Insólita propuesta de matrimonio en pleno sorteo de la Lotería de Navidad",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzJmOFJqM2ltWkRJVWsyNGtFSmhvRnoyRjFzdDZNVThWVXFObENnamtJeFUzYkpFMVJ3QXlJMXJ5eEtaNnB0YlFLZjBDR21VUks5Z2RoQ2FpbXJWRnJYQkUzaWduWF9BNkIxYnV0S2tndkpjdlVJQ2VWYXdYdTY0ZERsWjRIUzlOUEc3clRyeGRqSGg4UnFoV2E1TmFkYmFfMG02MzJuWlZ3NWc2bXJwLUlJOEcwMDNNWUFCaUx30gG-AUFVX3lxTE9WOXdYNHlaTVFURFhOUzAyMXdRREx1VDdpeWh5SmFrckRZc01tNVA4NV9USzZyT2xacUEyWFBFbGRHMjMzeXFJUjc5cEphQVllbDg1dWJDLURzQzdnaE9tY2RwTHo1a2g2Tzh3WlREdHBWRGM4SzRsLUtPZndWRG94N1c4alBYNDZDbGxuM01GcG5GcmxwOTBZLVNKaExheVQ5LXBERTEwZFU2NTFwTEhHSWR4WW5QR2JrVnNMcXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlpfRUlSTzZHT0FPalVIYmNObTVqeENjODJrNl8ydnQ0WTZiYUtCd1RkUTV6NjhUMzlFSXVDNm1ONmYyQzh2N2RNaXVGeFE0ZEdYOHdYX1RMdGhQMlR3NEtUcUktLXROOE85eGYwb3c1RFhiOUc3WkNydU9iYzdhaWFhaGlGQlBpbzkxdjdJQUdMUElLU1kyQXVWWkwxXzBCRjJHMC01TVdLY2I2MkhWNWNMcTk4am0wOGJr0gHAAUFVX3lxTE1fZklhbVVWV3N5RU53VGJtOVJLaUVxcHRBc3pNd19jU0J6LU9mNHU4SlZfenFVcWxNdnRXNDBpV1BneXJSSVdJS19vMDdCYU9EVUZPTEhmQWoyTzRqbEM4SkRna1NYN2lXdGx2dTQ2MjRCNGZQUlA2OHRuWUctMDBsUDdOWmNYc2lXWkxuQjRvb1p6THFMR0F3QmdjUmZqQ3FadDF5ZlRjaTZPVUl6Y3otazVlcVFJRjB5dnJ6U1V2cA?oc=5",
    "date": "2026-12-22T13:16:14.000Z",
-   "source": "El Periódico",
+   "source": "La Nueva España",
    "origin": "Google News · Insólito"
   },
   {
@@ -18119,15 +18165,6 @@
    "origin": "FAZ · Feuilleton"
   },
   {
-   "title": "Schriftsteller verarbeiten Kriegserfahrungen von der ukrainischen Front",
-   "summary": "Viele Schriftsteller in der Ukraine wurden entweder eingezogen oder haben sich freiwillig an die Front gemeldet. Ihre Kriegserfahrungen verwandeln sie in ganz unterschiedliche Literatur. Wie prägen sie die Gegenwartsliteratur ihres Landes? von Oppen, Stephanie",
-   "link": "https://www.deutschlandfunkkultur.de/im-osten-nicht-neues-ukrainische-literatur-von-der-front-100.html",
-   "date": "2026-12-18T18:30:00.000Z",
-   "source": "Deutschlandfunk Kultur",
-   "image": "https://bilder.deutschlandfunk.de/6a/22/9f/18/6a229f18-9895-462a-a3a7-ab7a7cebff5f/ukraine-krieg-artur-dron-buch-kriegserfahrung-100-1920x1920.jpg",
-   "origin": "Deutschlandfunk Kultur · Literatur"
-  },
-  {
    "title": "Kreis Coburg: Auto rollt weg - kurioser Vorfall endet für Fahrer mit mehrfachen Ermittlungen",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEF5cnE4YmRCU1BlVC16YnoxZEY1emFwejlLcWpIM0JOaHhZLW5odkZibzFEWF9BTEY3RG82a0t0NjBDcjVTOG11Q1BjQkhFTnNjTERuVWJHVHBReDdSeDZvVm9WMjVNcThhNnpiVVJfckNaQ19fZXQ5S1dLd0haVE5wTlN2ckxXOGltODl2T3hIRzAybEljQkNxQzNIeTRha2k4TUZrWi1VdHNFUmpZVVBySWFMMHdC?oc=5",
@@ -18231,14 +18268,6 @@
    "source": "UPI Odd News",
    "image": "https://cdnph.upi.com/ph/st/th/2961797609032/2026/i/17976093647986/v1.5/Gallstone-Christmas-tree-draws-attention-at-Taiwan-hospital.jpg",
    "origin": "UPI Odd News"
-  },
-  {
-   "title": "Nuestras ideas para celebrar una Navidad insólita en familia en París y la región de Île-de-France los días 24 y 25 de diciembre de 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOUXI2LVc2OGJwV3BGaFYyMDBlYmh5eDJLY0Q1TndDREkxRmxRc2UxU1RPZEtPeVJCRFl1OWFLMW9VY0dVa0JDSDMzQkhuNzBjaUJVS0thd0FkTUt5NTUtWTUwaDVlMkQ0NUNCLU9lNGpWVjg0TGtmV1ZCa25XQUFpR3pMU0Y2aXdVMnhmRklXS09ibTREZ3A4ZkJiaV9ybm5ReGRZcXRwNmFhV3NkSDFhdE1Da1I2WFlTRm1ueTlzaWpkRjJRNGZyYUhEUUlzdDI2UHpLcTliREpLOEhwakdxdlhoN2NuV1gwTnh0N1FaYWlsZkY2YXBSUklNRkhqN21YNXQtRjNfaThVZFZyRndzQ2NyYXF1ZG5qWk5RajVvcw?oc=5",
-   "date": "2026-12-18T15:08:29.000Z",
-   "source": "Sortir à Paris",
-   "origin": "Google News · Insólito"
   },
   {
    "title": "Kurios: Strafe - Frau aus Hinte erlebt Hickhack im Emder Parkhaus",
@@ -19264,14 +19293,6 @@
    "origin": "Google News · Insolito"
   },
   {
-   "title": "Simone Lugner: So kurios feiert sie Weihnachten",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON2JsWU5hQVhvbEt6c1ZWZk5kNG1QNjI3bE95bFdnbmZILV9pWnVzWk1DNHByTEJDSzVRb0Z6SVJKRHVubGFqdXd1YTlqcDR1VlZMUjA4dXd0QzJydTdKYnBLT2FQMGhtczRMRHFxOW1Za2p6cEJ5bmJoQWw2VXZpelVxMmXSAYoBQVVfeXFMUFNhSXJzLXlCSUNENVQwOVZvdDV0dDd3c3pUc3lqV0VPRXdzekVWLWZ0WXpZZENlRWlYUzZaYkpENnQzRFU0VkkyaEtWdG1qdndBdUcxbWsxbUNEX0xGUHBXZDlyMDBCSUo5NkJteTJlTmktVmliMEZ3STlBTTN4ZWZ5TGRNRjNwS3ZR?oc=5",
-   "date": "2026-12-16T10:36:54.000Z",
-   "source": "oe24",
-   "origin": "Google News · Kurioses"
-  },
-  {
    "title": "The Trouble with Love (and What to Do About It)",
    "summary": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of…",
    "link": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
@@ -19455,20 +19476,28 @@
    "origin": "Open Culture"
   },
   {
+   "title": "Decreto Bollette 2027, il price cap: cosa cambia per luce, gas e imprese dal 1° gennaio (e quanto si risparmia davvero)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnYyMUFvRmVkZk9IWGRZSDVQZVl0NndsTWZCS3dnZlRpSzNPR2dVT0xwZXNyS2tvUlozMVdUSnVUTm8yRlRYb3dkUWo1RXZSUHlhNzVxSXlEQ0xqMkhPTm1aSDVFSUw2Qy0tcUxvOVpXZGQ4RFF4SkJCV2xFb2RMLVlaei1DOHAwaVRLRlNISmoxQWFhOU1Qb2pnNWpUemx4WTNHd2VFODVFTUppTXktM294MVVad9IBuwFBVV95cUxPbUxPNTBpN05HT0M5emx0c3JNeWROWGhLdkNOLVVfOXIxTkgwVE9jOXYyVHpCd3dwMDZsd0tyWnQ0Z29DMk1zLXp0anB5YWZNNjV4MjhMMlpSajh5ZlkzSFR3dWR2YUlWb2NfdW9HUm52WThCc1c3NC1TX0lFbkVqcFFmUk5wVjBTcW9oQlA4NFJ0T0FIbEVDVHVURC1jakt2a1pwWGZnTmtxX3JuRGxzUHpkcWJHaDdHYUFz?oc=5",
+   "date": "2026-12-26T10:43:45.000Z",
+   "source": "Il Messaggero",
+   "origin": "Google News · Energia"
+  },
+  {
+   "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+   "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+   "date": "2026-12-26T10:25:09.000Z",
+   "source": "Al Jazeera",
+   "origin": "Al Jazeera"
+  },
+  {
    "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
    "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
    "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-xml-mrss",
    "date": "2026-12-26T10:10:00.000Z",
    "source": "DW",
    "origin": "DW"
-  },
-  {
-   "title": "Decreto Bollette 2027, il price cap: cosa cambia per luce, gas e imprese dal 1° gennaio (e quanto si risparmia davvero)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnBwQlI2NmQxSlQ4eWNibldXbjlyXzlGc1Nwb0hLSzl3akZvNXFYbHYwS21Qc0V0bTdXWE9lX2RoZ3F6dzZxQk8yOTBUb3JEeWJSQTFmNG42S05weTBhak9mRENWMF9YSjNsWWFwb0JtS0xYWHJ4QlpTV2xKdm5BQlMwdTZIQ1BfRk9ZN2FzY2ZmRVpNdzN0a20xR1ptVVJKQU9aVDdBU1hxcDV2ak5CWTZiZVE2d2V6QndwTE50aEhjZ9IBwAFBVV95cUxNSlZGajNTbndXaHdsZ2JXMUItNVRsTDcwd0ptSjRXT1o1eHZTWDlFTDNBUUp0czhVWXlCcDN5UFVrZjVicFR4N3dVdzJleW1IQjVGcDJQTnFiLVVzbDlVR21hT2JyUWdTODlya3VUb1ozSHJPVEphWEVQMU9EengtcGZxZkZldTF6RjBISWtIUDExSG0yZ0o0VmlDUURCNW9kcC1oa2dhU1BBOEgzdHFKa1R1NTlIVmFaMVRVN0RuNnE?oc=5",
-   "date": "2026-12-26T10:02:47.000Z",
-   "source": "Corriere Adriatico",
-   "origin": "Google News · Energia"
   },
   {
    "title": "Ex PM Hasina to return to Bangladesh on Monday",
@@ -19604,7 +19633,7 @@
   {
    "title": "​Decreto Bollette 2027, cosa cambia dal 1° gennaio (e quanto si risparmia davvero)",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDI5bDlBZTNuWEVXdEdyNEpzd0xyWXdoa0N5YkhRWjVJSGhTZUpZUFJTV0FEQkx4WVJueXMxVjU1ZTlFQWdka29idHhhZzV5UFFab0JyazVQWXBKT1JFTHNUMzdOTWdWbExHTTJrRnUyNFlCZXQwWXhyeEdBQzhnUEt3LXd2RmcyZzdYWDFCaUZPaHltcUd2TTRPeEF0R0FXd2Rlb0lNaWJJZjlC0gGyAUFVX3lxTFBqLWpHeXpVaFFyWlhKTVBFQ3Y0d0dzclhfeGc3NHNnTkRmUUJQeUcwenRNMVNTMDBHbGQtck5hbTg0NmJBOW1xVXRxOHBEREF6aWNiempDZm1yZDQ2dktxck4zUkdEaUozbzY5RjR2REtVWmhHdjl1LUpqYXZmRndReGUtTWhra0lJem9HTU5HX3FsNjVxSmpHanJ1NVl2S3JqakFaOUtfeVJYbVFGcEFWa1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN2U2b3ZVYTBCYWV0SWs0bTN5c3R1MC1wNkkyemZNQ1JqLTZJZkNfM2pueFpzaHRLa25xMWJhUG8zanFjNjRfdi1YMWx5Y01BVUNkVTFfSnBQN0lmZFpjbW1aZmd6WE41amw1TnktTEFFMWZkbUgxUmxMVjI4bkNodm4yQ2JKS0RkRHRsOTN1c1JFM09wRHBqcDRFdFJySXFzR0FOX3FTVW5wSmgyNWhqYjZSdUJOMjVxQzRNbFJoRkdNanJBSlZjODZ30gHPAUFVX3lxTFBDV2lmRkZyd29sUWNYVUdqeTZ2QUtKS0RhVUVwS2NoVVZFQ2xzaGR4LXNmS3RxTlJPVV9ETmR0ODk3UmR3TmtUdkZpcEwwWmdweXQ3NHdESTBtc1FhaG5oZXdwbmN5SUhhZExQOEFQSmQwekdWSXk1RzZGeVdFeFhMLTYzb2o3SzhkYU1MNWtFNEFQVVU1UVNGcEc2eHV5SktjUmM4cUVzU2lDajJtSTAwWjUwUFNQUW1ZQVVxME1ZSGNFWWw5U051R0YwaHdCTQ?oc=5",
    "date": "2026-12-26T08:33:25.000Z",
    "source": "Il Mattino",
    "origin": "Google News · Energia"
@@ -20890,32 +20919,6 @@
    "origin": "Al Jazeera"
   },
   {
-   "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-   "summary": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
-   "link": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-   "date": "2026-12-25T05:55:39.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
-   "title": "A Ukrainian soldier prays for peace on Christmas",
-   "summary": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-   "date": "2026-12-25T05:47:58.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
-   "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-   "summary": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of…",
-   "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-   "date": "2026-12-25T05:42:05.000Z",
-   "source": "France 24",
-   "author": "FRANCE 24",
-   "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-   "origin": "France 24"
-  },
-  {
    "title": "Decreto Bollette, cosa cambia da gennaio 2027 con il price cap al prezzo del gas?",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlBhLU1LaThQUmtRSUxLb1UxanVSTWNIS2dUSFpYakR6SVpTRXNOaC1XTXhJaFd0VGtnZm1iZ1dMTGVyYmduQTJrbWxqOWJUTFdOUzVOXy05SHg1WWk2NmZHSmpwc3d5Wi0ycnNvdkI3SVE2d1h4TXZlRVZDcUFYZXBxaw?oc=5",
@@ -22035,14 +22038,6 @@
    "date": "2026-12-23T17:25:48.000Z",
    "source": "brennessel magazin",
    "origin": "Google News · Energie"
-  },
-  {
-   "title": "Auto elettriche a bocca asciutta: nulla dai 14,4 miliardi per l'energia e la filiera protesta",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTl6SWg1aWp6aDVXYVNfY2dDMWxRaDJCQmJhLUtDdUtQWmNtbkNDVkNGN2E1YWJhY3k2b3lBWW1IUVZYSldDWGFlNnRLRmxsLXRsY2dvT0dYSExteVp2bGxSUzdxcmVwMjkzN08zbkNDU3lxRWV2c1JhSG5zRHlqbVhWT2JUX2E1LXNabDVldDhQVGh6aW00OFNqQ05ySTA1bXg2ZldpLWt4YzJoeTlYaUdiemJtdw?oc=5",
-   "date": "2026-12-23T17:04:50.000Z",
-   "source": "Rinnovabili",
-   "origin": "Google News · Energia"
   },
   {
    "title": "Aquí no yace el Bueno: la última lápida en el cementerio burgalés de Sad Hill",
@@ -24897,16 +24892,6 @@
    "origin": "WAZ Essen"
   },
   {
-   "title": "Gasspeicher: Branchenverband sieht Gasversorgung für diesen Winter gesichert",
-   "summary": "Die deutschen Gasspeicher sind derzeit nicht einmal zur Hälfte gefüllt. Laut Branchenverband ist Deutschland aber gut vorbereitet – sogar auf einen extrem kalten Winter.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/gasspeicher-fuellstand-gasversorgung-bundesnetzagentur-ines-reiche-gxe",
-   "date": "2026-12-20T10:37:24.000Z",
-   "source": "ZEIT ONLINE",
-   "author": "Sophia Reddig",
-   "image": "https://img.zeit.de/wirtschaft/2026-12/gasspeicher-fuellstand-gasversorgung-bundesnetzagentur-ines-reiche-gxe-foto-1/original__640x360",
-   "origin": "ZEIT ONLINE · Wirtschaft"
-  },
-  {
    "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
    "summary": "Surviving cast members from Frank Capra’s 1946 Christmas classic talk about the legacy of one of the greatest American films ever made “It’s a wonderful life,” begins the voicemail message on Karolyn Grimes’s mobile phone. “You’ve reached Karolyn. Zuzu.” When Grimes returns the Guardian’s call soon…",
    "link": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
@@ -26048,66 +26033,6 @@
    "origin": "El Mundo Today"
   },
   {
-   "title": "Attacco hacker a Milano: migliaia di robot aspirapolvere iniziano a sniffare cocaina",
-   "summary": "Antonio Salituro L'articolo Attacco hacker a Milano: migliaia di robot aspirapolvere iniziano a sniffare cocaina proviene da Lercio .",
-   "link": "https://www.lercio.it/attacco-hacker-a-milano-migliaia-di-robot-aspirapolvere-iniziano-a-sniffare-cocaina/",
-   "date": "2026-12-16T10:45:03.000Z",
-   "source": "Lercio",
-   "author": "lercio",
-   "image": "https://www.lercio.it/wp-content/uploads/2026/12/robot-cocaina-300x201.jpeg",
-   "origin": "Lercio"
-  },
-  {
-   "title": "Benevento, donna va al Pronto Soccorso e scopre di essere un uomo",
-   "summary": "Alfonso Biondi L'articolo Benevento, donna va al Pronto Soccorso e scopre di essere un uomo proviene da Lercio .",
-   "link": "https://www.lercio.it/benevento-donna-va-al-pronto-soccorso-e-scopre-di-essere-un-uomo/",
-   "date": "2026-12-16T10:38:45.000Z",
-   "source": "Lercio",
-   "author": "Alfonso Biondi",
-   "image": "https://www.lercio.it/wp-content/uploads/2024/11/prontosoccorsoselfservice-300x160.jpg",
-   "origin": "Lercio"
-  },
-  {
-   "title": "Salvini pubblica un video in cui parla di treni",
-   "summary": "Antonio Salituro L'articolo Salvini pubblica un video in cui parla di treni proviene da Lercio .",
-   "link": "https://www.lercio.it/salvini-pubblica-un-video-in-cui-parla-di-treni/",
-   "date": "2026-12-16T10:36:55.000Z",
-   "source": "Lercio",
-   "author": "lercio",
-   "image": "https://www.lercio.it/wp-content/uploads/2026/11/cc8a57f3-4df4-4ea7-906e-4473b32a5ef1-300x157.png",
-   "origin": "Lercio"
-  },
-  {
-   "title": "Alessandro Barbero racconta una barzelletta impiegando meno di 2 ore",
-   "summary": "Karl Mirabelli L'articolo Alessandro Barbero racconta una barzelletta impiegando meno di 2 ore proviene da Lercio .",
-   "link": "https://www.lercio.it/alessandro-barbero-racconta-una-barzelletta-impiegando-meno-di-2-ore/",
-   "date": "2026-12-16T10:35:11.000Z",
-   "source": "Lercio",
-   "author": "lercio",
-   "image": "https://www.lercio.it/wp-content/uploads/2021/10/alessandro-barbero-300x160.jpg",
-   "origin": "Lercio"
-  },
-  {
-   "title": "Cambiamento climatico: col passare degli anni le stagioni della Juve termineranno sempre più presto",
-   "summary": "Davide Paolino L'articolo Cambiamento climatico: col passare degli anni le stagioni della Juve termineranno sempre più presto proviene da Lercio .",
-   "link": "https://www.lercio.it/cambiamento-climatico-col-passare-degli-anni-le-stagioni-della-juve-termineranno-sempre-piu-presto/",
-   "date": "2026-12-16T10:33:53.000Z",
-   "source": "Lercio",
-   "author": "Davide Paolino",
-   "image": "https://www.lercio.it/wp-content/uploads/2026/10/luciano-spalletti-300x160.jpg",
-   "origin": "Lercio"
-  },
-  {
-   "title": "“Una storia di riscatto”, Jalisse candidati a leader del Campo Largo",
-   "summary": "Andrea Bonechi L'articolo “Una storia di riscatto”, Jalisse candidati a leader del Campo Largo proviene da Lercio .",
-   "link": "https://www.lercio.it/una-storia-di-riscatto-jalisse-candidati-a-leader-del-campo-largo/",
-   "date": "2026-12-16T10:29:45.000Z",
-   "source": "Lercio",
-   "author": "Chiorbaciov",
-   "image": "https://www.lercio.it/wp-content/uploads/2020/12/jalisse-300x160.jpg",
-   "origin": "Lercio"
-  },
-  {
    "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
    "summary": "Several generations of children around the world have now grown up hearing the story of Sadako Sasaki. Just two years old when the American atomic bomb detonated a mile from her home in Hiroshima in 1945, she at first seemed miraculously uninjured; only in early adolescence did she develop the…",
    "link": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html",
@@ -26378,6 +26303,14 @@
    "source": "Atlas Obscura",
    "image": "https://img.atlasobscura.com/HH8uzpOdwv_SC1gCJaG5xNOXAE5YBujTQKzb9KhLPnM/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wNTEz/M2JhNi1hZWQ4LTQ5/YTAtYjM0Ni0xYWM0/ZWQzNTQwNzcwMjVj/ZTQ4ZjNkYzViZGU2/YzZfSU1HXzA3MTcg/Mi5qcGVn.jpg",
    "origin": "Atlas Obscura"
+  },
+  {
+   "title": "How much have Pennsylvania’s gas prices have risen since last Christmas?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYVRtaDFmSUdaLUpnUVJVOGlpR21ObHU2MlRCODhiVURud29TSkc5blNuZjRFTHpVU19wREo3YmZKLWYzVkVHbFpMTkxzUHhJc1BvVW9hbWNJUGl6ZERaRmZsNnE1NGpIZ2syR2pUN1RlV0Q4SDlNcUhBQUZJa054a3dVVlhHLU0?oc=5",
+   "date": "2026-12-24T17:37:04.000Z",
+   "source": "AOL.co.uk",
+   "origin": "Google News · Energy"
   },
   {
    "title": "Revolution in Tbilisi, Georgia",
@@ -28220,6 +28153,14 @@
    "origin": "Google News · Florida Man"
   },
   {
+   "title": "Interaktive Live-Grafiken: So voll sind die Gasspeicher in Bayern aktuell",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNWc5djdtR3E1UGxrdVlraGdza0tQQ2hpazIzWG0zeE1TSHUteGN6X2NKWmdlWkN3R0Fqa0JIU0o0czYtSnk4UFMtNEVzYldUMmNGbDVaS2J4V0dvc3FOZmIzMmNEeGJnS0hPdy1zQnVuWVRQRGVqQjhfSWlIZXpQVzc0T25CZmNfQTB2bzQ4aEhOdW9vTHZvcXRwWm1tcEpCQmJJLWdCdXN1S0dPZlR3c2t5MHBURTNKLXZuQ3FrRWVkeGF2YWhZRFRiT3Y?oc=5",
+   "date": "2026-12-26T10:31:26.000Z",
+   "source": "Augsburger Allgemeine",
+   "origin": "Google News · Energie"
+  },
+  {
    "title": "Partys, Comedy und Fangen spielen: Hier feiert Düsseldorf das letzte Wochenende des Jahres – unsere Tipps",
    "titleEn": "Parties, comedy and playing tag: This is how Düsseldorf celebrates the last weekend of the year – our tips",
    "summary": "",
@@ -28518,14 +28459,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGw2OU5NSTZBaHNCX3VzNjU3UTB0bERmMEJkT0J4SkNIbHZhQjdBaUZmTEQzS3RMRXVzV0pGby1USEU2bWhJOU1BVHJIeERoZl9MY1ZEbnRIaWMwYnEzYmVVSjFCZDFHTWJ1TWhLSzRqTXNGV1ZUZ0lMZkZCc1ltYk1oWW5uOERIdjFkUXI1cm96WkRMNl8zelhYZjY?oc=5",
    "date": "2026-12-24T13:35:00.000Z",
    "source": "Hassan KOHEN",
-   "origin": "Google News · Energie"
-  },
-  {
-   "title": "Deutschland verlängert niedrigere Netzentgelte bei atypischer Stromnutzung - Nachrichten und Statistiken",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVW5ZY3hjaTNSWkNQWFVITGRVVVdKT3ROd0lMNmMyMEdxQ3pZekZzSTVuZjFRMWZDNVltNlFDVDE3RWpPZlU0cGZldldMelN1ZTN6elF1dnBDVTZJQ2NuOVNBa0oyb05iMXBqMm1Cai0yZXBZM0YwblVlSU93MTY5SktFV2lHLUFuZ1g1WWs4MTI1eEEwMEdMVXhMRQ?oc=5",
-   "date": "2026-12-24T13:22:01.000Z",
-   "source": "IndexBox",
    "origin": "Google News · Energie"
   },
   {
@@ -37093,7 +37026,7 @@
    "category": "Market",
    "source": "Rausgegangen · Düsseldorf",
    "ok": true,
-   "fetchedAt": "2026-12-24T10:42:13.302Z"
+   "fetchedAt": "2026-12-26T10:55:09.814Z"
   },
   "https://rausgegangen.de/en/events/gagstorm-comedy-open-mic-39/": {
    "title": "GagStorm Comedy - Open Mic",
@@ -39673,7 +39606,7 @@
    "category": "Concerts & Music",
    "source": "Rausgegangen · Essen",
    "ok": true,
-   "fetchedAt": "2026-12-24T10:42:13.302Z"
+   "fetchedAt": "2026-12-26T10:55:09.814Z"
   },
   "https://rausgegangen.de/en/events/baldeneysee-und-dampfzug-fuhrung-im-essener-suden-mit-deinem-944/": {
    "title": "Baldeneysee und Dampfzug - Führung im Essener Süden mit deinem Smartphone",
@@ -40978,7 +40911,7 @@
    "category": "Children & Families",
    "source": "Rausgegangen · Düsseldorf",
    "ok": true,
-   "fetchedAt": "2026-12-24T10:42:13.302Z"
+   "fetchedAt": "2026-12-26T10:55:09.814Z"
   },
   "https://rausgegangen.de/en/events/goldcomedy-der-hotspot-fur-frische-comedy-in-dusseldorf-2/": {
    "title": "GoldComedy - Der Hotspot für frische Comedy in Düsseldorf!",
@@ -41098,7 +41031,7 @@
    "category": "Party",
    "source": "Rausgegangen · Essen",
    "ok": true,
-   "fetchedAt": "2026-12-24T10:42:13.302Z"
+   "fetchedAt": "2026-12-26T10:55:09.814Z"
   },
   "https://rausgegangen.de/en/events/comedy-club-dusseldorf-open-mic-25/": {
    "title": "Comedy Club Düsseldorf Open Mic",
@@ -42088,7 +42021,7 @@
    "category": "Theater",
    "source": "Rausgegangen · Essen",
    "ok": true,
-   "fetchedAt": "2026-12-24T10:42:13.302Z"
+   "fetchedAt": "2026-12-26T10:55:09.814Z"
   },
   "https://rausgegangen.de/en/events/dornroschen-251/": {
    "title": "Dornröschen",
@@ -42103,7 +42036,7 @@
    "category": "Theater",
    "source": "Rausgegangen · Essen",
    "ok": true,
-   "fetchedAt": "2026-12-24T10:42:13.302Z"
+   "fetchedAt": "2026-12-26T10:55:09.814Z"
   },
   "https://rausgegangen.de/en/events/area51-techno-holy-schranz-2-floors-x-r25-dusseldorf-0/": {
    "title": "AREA51 TECHNO - HOLY SCHRANZ / 2 FLOORS x R25 Düsseldorf",
@@ -42133,7 +42066,7 @@
    "category": "Party",
    "source": "Rausgegangen · Bochum",
    "ok": true,
-   "fetchedAt": "2026-12-24T10:42:13.302Z"
+   "fetchedAt": "2026-12-26T10:55:09.814Z"
   },
   "https://rausgegangen.de/en/events/holy-beats-1/": {
    "title": "HOLY BEATZ",
@@ -42163,7 +42096,7 @@
    "category": "Party",
    "source": "Rausgegangen · Bochum",
    "ok": true,
-   "fetchedAt": "2026-12-24T10:42:13.302Z"
+   "fetchedAt": "2026-12-26T10:55:09.814Z"
   },
   "https://rausgegangen.de/en/events/flohmarkt-im-autokino-essen-46/": {
    "title": "Flohmarkt im Autokino Essen",
